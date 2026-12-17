@@ -17,9 +17,8 @@
 
 ## 🚀 About Me
 
-Hi, I'm **Yusef Mirshahvaladi**, a Web Developer focused on building modern, scalable, and user-friendly applications.
+Hi, I'm **Yusef Sensei**, a Web Developer focused on building modern, scalable, and user-friendly applications and websites.
 
-- 🌍 Based in Qom, Iran
 - 💻 Focused on **React.js, Next.js, and TypeScript**
 - ⚙️ Experienced in building full-stack applications with **Node.js, PostgreSQL, and Prisma**
 - 🧠 Interested in AI-assisted development, automation, and developer tools
